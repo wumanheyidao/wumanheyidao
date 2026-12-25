@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="38" viewBox="0 0 400 38" fill="none">
+<defs>
+    <linearGradient id="lbl-narrow-light-past-year" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+    <g>
+      <text x="2" y="12" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#0284C7">CONTRIBUTION TELEMETRY</text>
+      <text x="2" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">这一年</text>
+      <text x="61.92" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748B">·  Past Year</text>
+      <line x1="2" y1="37" x2="398" y2="37" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+      <rect x="2" y="36" width="44" height="2" rx="1" fill="url(#lbl-narrow-light-past-year)" />
+    </g>
+  
+</svg>

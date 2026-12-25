@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="202" viewBox="0 0 400 202" fill="none">
+<defs>
+    <clipPath id="hdr-narrow-light-clip">
+      <rect x="0.75" y="0.75" width="398.5" height="200.5" rx="16" />
+    </clipPath>
+    <linearGradient id="hdr-narrow-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="52%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="hdr-narrow-light-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(14, 165, 233, 0.0)" />
+      <stop offset="28%" stop-color="rgba(255, 255, 255, 0.95)" />
+      <stop offset="68%" stop-color="#0284C7" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="rgba(14, 165, 233, 0.0)" />
+    </linearGradient>
+    <radialGradient id="hdr-narrow-light-glow-a" cx="18%" cy="8%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hdr-narrow-light-glow-b" cx="88%" cy="88%" r="56%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="hdr-narrow-light-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="rgba(15, 23, 42, 0.08)" />
+    </pattern>
+  
+    <linearGradient id="hdr-narrow-light-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="62%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <filter id="hdr-narrow-light-dot-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+    
+    <g clip-path="url(#hdr-narrow-light-clip)">
+      <rect x="0.75" y="0.75" width="398.5" height="200.5" fill="url(#hdr-narrow-light-bg)" />
+      <rect x="0.75" y="0.75" width="398.5" height="200.5" fill="url(#hdr-narrow-light-glow-a)" />
+      <rect x="0.75" y="0.75" width="398.5" height="200.5" fill="url(#hdr-narrow-light-glow-b)" />
+      <rect x="0.75" y="0.75" width="398.5" height="200.5" fill="url(#hdr-narrow-light-grid)" opacity="0.65" />
+      <line x1="16" y1="1.25" x2="384" y2="1.25" stroke="url(#hdr-narrow-light-rim)" stroke-width="1.2" />
+    </g>
+    <rect x="0.75" y="0.75" width="398.5" height="200.5" rx="16" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1.2" />
+  
+    <g>
+      <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#0284C7">@wumanheyidao</text>
+      <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.4" fill="url(#hdr-narrow-light-name-grad)">wumanheyidao</text>
+      <text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A">折腾硬件、代码与 AI 的数字工作台</text>
+
+      <g>
+        <rect x="20" y="99" width="175" height="24" rx="12" fill="rgba(255, 255, 255, 0.85)" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <circle cx="32" cy="111" r="3.2" fill="#10B981" filter="url(#hdr-narrow-light-dot-glow)" />
+        <text x="42" y="115" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#0F172A">Working on Smart-Farm</text>
+      </g>
+
+      
+        <g>
+          <rect x="20" y="136" width="114.66666666666667" height="48" rx="10" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+          <text x="77.33333333333334" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0F172A">2</text>
+          <text x="77.33333333333334" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#64748B">REPOS</text>
+        </g>
+      
+        <g>
+          <rect x="142.66666666666669" y="136" width="114.66666666666667" height="48" rx="10" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+          <text x="200.00000000000003" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0F172A">0</text>
+          <text x="200.00000000000003" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#64748B">STARS</text>
+        </g>
+      
+        <g>
+          <rect x="265.33333333333337" y="136" width="114.66666666666667" height="48" rx="10" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
+          <text x="322.6666666666667" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0284C7">13</text>
+          <text x="322.6666666666667" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#64748B">CONTRIB</text>
+        </g>
+      
+    </g>
+  
+</svg>

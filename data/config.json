@@ -1,0 +1,92 @@
+{
+  "user": "wumanheyidao",
+  "name": "wumanheyidao",
+  "timezone": "Asia/Shanghai",
+  "showHeader": true,
+  "showFooter": true,
+  "taglineZh": "折腾硬件、代码与 AI 的数字工作台",
+  "taglineEn": "Building hardware, software & AI experiments.",
+  "status": {
+    "label": "RECENT",
+    "fallback": "Exploring hardware & AI"
+  },
+  "labels": {
+    "works": {
+      "eyebrow": "SELECTED PROJECTS",
+      "zh": "精选项目",
+      "en": "Featured Works"
+    },
+    "year": {
+      "eyebrow": "CONTRIBUTION TELEMETRY",
+      "zh": "这一年",
+      "en": "Past Year"
+    },
+    "photos": {
+      "eyebrow": "VISUAL ARCHIVE",
+      "zh": "光影与作品墙",
+      "en": "Gallery"
+    }
+  },
+  "works": [
+    {
+      "repo": "wumanheyidao/Smart-Farm",
+      "title": "Smart-Farm",
+      "zh": "面向农业场景的智能监测与控制实践，连接传感器采集与嵌入式自动化。",
+      "en": "Smart agriculture sensing and embedded automation experiment.",
+      "tags": ["C++", "Embedded", "IoT"],
+      "accent": "cyan"
+    },
+    {
+      "repo": "wumanheyidao/poker-game",
+      "title": "poker-game",
+      "zh": "有空一起拉 · 轻量级网页扑克小游戏，打开浏览器即刻开局。",
+      "en": "Lightweight browser poker game designed for quick casual sessions.",
+      "tags": ["HTML5", "Web Game", "Interactive"],
+      "accent": "violet"
+    }
+  ],
+  "year": {
+    "title": "Contribution Activity",
+    "subtitle": "Daily commits, PRs & issues synced automatically",
+    "totalLabel": "TOTAL",
+    "activeDaysLabel": "ACTIVE DAYS",
+    "bestStreakLabel": "BEST STREAK",
+    "currentStreakLabel": "CURRENT",
+    "less": "Less",
+    "more": "More"
+  },
+  "photos": [
+    {
+      "file": "01.jpg",
+      "title": "Aurora Horizon",
+      "subtitle": "Night Lab · 2026",
+      "tag": "NIGHT",
+      "fallbackArt": "aurora"
+    },
+    {
+      "file": "02.jpg",
+      "title": "Precision PCB Trace",
+      "subtitle": "Embedded Routing",
+      "tag": "HARDWARE",
+      "fallbackArt": "pcb"
+    },
+    {
+      "file": "03.jpg",
+      "title": "Parametric Wireframe",
+      "subtitle": "3D CAD Study",
+      "tag": "BLUEPRINT",
+      "fallbackArt": "blueprint"
+    },
+    {
+      "file": "04.jpg",
+      "title": "Midnight Skyline",
+      "subtitle": "City Reflection",
+      "tag": "GALLERY",
+      "fallbackArt": "skyline"
+    }
+  ],
+  "footer": {
+    "quote": "Stay curious, keep building.",
+    "caption": "AUTO-UPDATED VIA GITHUB ACTIONS"
+  }
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" fill="none">
+<defs>
+    <clipPath id="work-poker-game-light-clip">
+      <rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" />
+    </clipPath>
+    <linearGradient id="work-poker-game-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="52%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="work-poker-game-light-rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(14, 165, 233, 0.0)" />
+      <stop offset="28%" stop-color="rgba(255, 255, 255, 0.95)" />
+      <stop offset="68%" stop-color="#6366F1" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="rgba(14, 165, 233, 0.0)" />
+    </linearGradient>
+    <radialGradient id="work-poker-game-light-glow-a" cx="8%" cy="14%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="work-poker-game-light-glow-b" cx="94%" cy="86%" r="46%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="work-poker-game-light-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="rgba(15, 23, 42, 0.08)" />
+    </pattern>
+  </defs>
+
+      
+    <g clip-path="url(#work-poker-game-light-clip)">
+      <rect x="0.75" y="0.75" width="838.5" height="152.5" fill="url(#work-poker-game-light-bg)" />
+      <rect x="0.75" y="0.75" width="838.5" height="152.5" fill="url(#work-poker-game-light-glow-a)" />
+      <rect x="0.75" y="0.75" width="838.5" height="152.5" fill="url(#work-poker-game-light-glow-b)" />
+      <rect x="0.75" y="0.75" width="838.5" height="152.5" fill="url(#work-poker-game-light-grid)" opacity="0.65" />
+      <line x1="16" y1="1.25" x2="824" y2="1.25" stroke="url(#work-poker-game-light-rim)" stroke-width="1.2" />
+    </g>
+    <rect x="0.75" y="0.75" width="838.5" height="152.5" rx="16" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1.2" />
+  
+      <g>
+        <rect x="28" y="22" width="3" height="32" rx="1.5" fill="#6366F1" />
+        <text x="42" y="35" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#6366F1">02  ·  wumanheyidao/poker-game</text>
+        <text x="42" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="20" font-weight="750" letter-spacing="-0.3" fill="#0F172A">poker-game</text>
+
+        <text x="28" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A">有空一起拉 · 轻量级网页扑克小游戏，打开浏览器即刻开局。</text>
+        <text x="28" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#64748B">Lightweight browser poker game designed for quick casual sessions.</text>
+
+        
+    <g>
+      <rect x="28" y="114" width="57" height="22" rx="11" fill="rgba(99, 102, 241, 0.08)" stroke="rgba(99, 102, 241, 0.24)" stroke-width="1" />
+      <text x="56.5" y="128.85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4338CA">HTML5</text>
+    </g>
+  
+    <g>
+      <rect x="93" y="114" width="73" height="22" rx="11" fill="rgba(99, 102, 241, 0.08)" stroke="rgba(99, 102, 241, 0.24)" stroke-width="1" />
+      <text x="129.5" y="128.85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4338CA">Web Game</text>
+    </g>
+  
+    <g>
+      <rect x="174" y="114" width="76" height="22" rx="11" fill="rgba(99, 102, 241, 0.08)" stroke="rgba(99, 102, 241, 0.24)" stroke-width="1" />
+      <text x="212" y="128.85" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#4338CA">Interactive</text>
+    </g>
+  
+        
+    <g>
+      <circle cx="797" cy="38" r="14" fill="rgba(255, 255, 255, 0.85)" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+      <path d="M 793 42 L 801 34 M 796 34 L 801 34 L 801 39" stroke="#6366F1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    </g>
+  
+
+        <g font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#475569">
+          <text x="812" y="129" text-anchor="end">
+            <tspan fill="#E34C26">●</tspan><tspan> HTML</tspan>
+            <tspan fill="#64748B">   ·   </tspan>
+            <tspan fill="#D97706">★</tspan><tspan> 0</tspan>
+            <tspan fill="#64748B">   ·   </tspan>
+            <tspan fill="#64748B">upd 2026.02.26</tspan>
+          </text>
+        </g>
+        <text x="812" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">forks 0</text>
+      </g>
+    
+</svg>
