@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>wumanheyidao · GitHub 主页本地预览</title>
+  <title>wumanheyidao · Santal Architectural Minimalism 预览</title>
   <style>
     :root {
-      color-scheme: dark;
+      color-scheme: light;
     }
     * {
       box-sizing: border-box;
     }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: #0d1117;
-      color: #e6edf3;
-      transition: background 0.2s ease, color 0.2s ease;
+      font-family: 'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif;
+      background: #f2f2f0;
+      color: #111111;
+      transition: background 0.18s ease, color 0.18s ease;
     }
-    body.light {
-      color-scheme: light;
-      background: #ffffff;
-      color: #1f2328;
+    body.dark {
+      color-scheme: dark;
+      background: #111111;
+      color: #f2f2f0;
     }
     .toolbar {
       position: sticky;
@@ -33,43 +33,46 @@
       justify-content: space-between;
       gap: 12px;
       padding: 12px 20px;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
-      background: rgba(13, 17, 23, 0.88);
-      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #dcdcd9;
+      background: #f2f2f0;
     }
-    body.light .toolbar {
-      background: rgba(255, 255, 255, 0.9);
-      border-bottom-color: #d0d7de;
+    body.dark .toolbar {
+      background: #111111;
+      border-bottom-color: #262624;
     }
     .title {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
+      letter-spacing: 0.4px;
     }
     .controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
     }
     button {
-      border: 1px solid rgba(148, 163, 184, 0.28);
+      border: 1px solid #dcdcd9;
       background: transparent;
       color: inherit;
-      font-size: 12px;
+      font-size: 11px;
       padding: 6px 12px;
-      border-radius: 8px;
+      border-radius: 0;
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: all 0.12s ease;
+    }
+    body.dark button {
+      border-color: #262624;
     }
     button.active {
-      background: #38bdf8;
-      border-color: #38bdf8;
-      color: #06101e;
+      background: #111111;
+      border-color: #111111;
+      color: #f2f2f0;
       font-weight: 600;
     }
-    body.light button.active {
-      background: #0284c7;
-      border-color: #0284c7;
-      color: #ffffff;
+    body.dark button.active {
+      background: #f2f2f0;
+      border-color: #f2f2f0;
+      color: #111111;
     }
     .stage {
       display: flex;
@@ -79,25 +82,22 @@
     .github-frame {
       width: 100%;
       max-width: 896px;
-      border: 1px solid #30363d;
-      border-radius: 12px;
+      border: 1px solid #dcdcd9;
       padding: 24px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      background: #0d1117;
-      transition: max-width 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      gap: 18px;
+      background: #f2f2f0;
+      transition: max-width 0.18s ease, background 0.18s ease, border-color 0.18s ease;
     }
-    body.light .github-frame {
-      background: #ffffff;
-      border-color: #d0d7de;
+    body.dark .github-frame {
+      background: #111111;
+      border-color: #262624;
     }
     .github-frame.mobile {
       max-width: 424px;
       padding: 12px;
-      border-radius: 26px;
-      border-width: 2px;
-      gap: 10px;
+      gap: 14px;
     }
     .github-frame img {
       width: 100%;
@@ -106,39 +106,39 @@
     .group {
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 0;
     }
     .hint {
       text-align: center;
-      font-size: 12px;
-      opacity: 0.65;
+      font-size: 11px;
+      opacity: 0.6;
       padding-bottom: 24px;
     }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <div class="title">wumanheyidao / README.md · 现代科技暗夜风预览</div>
+    <div class="title">+ wumanheyidao · Santal Architectural Minimalism 预览</div>
     <div class="controls">
-      <button id="m-dark" class="active" type="button">桌面 · 深色 (dark)</button>
-      <button id="m-light" type="button">桌面 · 浅色 (light)</button>
-      <button id="m-ndark" type="button">手机 · 深色 (narrow-dark)</button>
-      <button id="m-nlight" type="button">手机 · 浅色 (narrow-light)</button>
+      <button id="m-light" class="active" type="button">桌面 · 浅色 (light)</button>
+      <button id="m-dark" type="button">桌面 · 深色 (invert)</button>
+      <button id="m-nlight" type="button">手机 · 浅色</button>
+      <button id="m-ndark" type="button">手机 · 深色</button>
     </div>
   </div>
 
   <div class="stage">
     <main id="frame" class="github-frame"></main>
   </div>
-  <div class="hint">修改 data/config.json 或往 data/photos/ 放照片后，运行 <code>npm run render</code> 并刷新本页即可看到更新。</div>
+  <div class="hint">修改 data/config.json 或往 data/photos/ 放照片后，运行 <code>npm run render</code> 并刷新本页即可查看更新。</div>
 
   <script>
     const frame = document.getElementById('frame');
     const btns = {
-      dark: document.getElementById('m-dark'),
       light: document.getElementById('m-light'),
-      'narrow-dark': document.getElementById('m-ndark'),
+      dark: document.getElementById('m-dark'),
       'narrow-light': document.getElementById('m-nlight'),
+      'narrow-dark': document.getElementById('m-ndark'),
     };
 
     const groups = [
@@ -150,9 +150,9 @@
     ];
 
     function render(mode) {
-      const isLight = mode.endsWith('light');
+      const isDark = mode.endsWith('dark');
       const isMobile = mode.startsWith('narrow-');
-      document.body.classList.toggle('light', isLight);
+      document.body.classList.toggle('dark', isDark);
       frame.classList.toggle('mobile', isMobile);
       Object.entries(btns).forEach(([k, el]) => el.classList.toggle('active', k === mode));
 
@@ -168,7 +168,7 @@
     }
 
     Object.entries(btns).forEach(([mode, el]) => el.addEventListener('click', () => render(mode)));
-    render('dark');
+    render('light');
   </script>
 </body>
 </html>

@@ -1,262 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="392" viewBox="0 0 840 392" fill="none">
-<defs>
-    <clipPath id="photos-light-clip">
-      <rect x="0.75" y="0.75" width="838.5" height="390.5" rx="20" />
-    </clipPath>
-    <linearGradient id="photos-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="52%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#F1F5F9" />
-    </linearGradient>
-    <linearGradient id="photos-light-rim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="rgba(14, 165, 233, 0.0)" />
-      <stop offset="28%" stop-color="rgba(255, 255, 255, 0.95)" />
-      <stop offset="68%" stop-color="#6366F1" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="rgba(14, 165, 233, 0.0)" />
-    </linearGradient>
-    <radialGradient id="photos-light-glow-a" cx="12%" cy="10%" r="48%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="photos-light-glow-b" cx="88%" cy="90%" r="48%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-    </radialGradient>
-    
-  <clipPath id="photos-light-tile-0"><rect x="18" y="18" width="503" height="172" rx="12" /></clipPath><clipPath id="photos-light-tile-1"><rect x="533" y="18" width="289" height="172" rx="12" /></clipPath><clipPath id="photos-light-tile-2"><rect x="18" y="202" width="289" height="172" rx="12" /></clipPath><clipPath id="photos-light-tile-3"><rect x="319" y="202" width="503" height="172" rx="12" /></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="402" viewBox="0 0 840 402" fill="none">
+<defs><clipPath id="photos-light-tile-0"><rect x="16" y="16" width="492" height="148" /></clipPath><clipPath id="photos-light-tile-1"><rect x="522" y="16" width="302" height="148" /></clipPath><clipPath id="photos-light-tile-2"><rect x="16" y="208" width="302" height="148" /></clipPath><clipPath id="photos-light-tile-3"><rect x="332" y="208" width="492" height="148" /></clipPath></defs>
 
-    <g clip-path="url(#photos-light-clip)">
-      <rect x="0.75" y="0.75" width="838.5" height="390.5" fill="url(#photos-light-bg)" />
-      <rect x="0.75" y="0.75" width="838.5" height="390.5" fill="url(#photos-light-glow-a)" />
-      <rect x="0.75" y="0.75" width="838.5" height="390.5" fill="url(#photos-light-glow-b)" />
-      
-      <line x1="20" y1="1.25" x2="820" y2="1.25" stroke="url(#photos-light-rim)" stroke-width="1.2" />
-    </g>
-    <rect x="0.75" y="0.75" width="838.5" height="390.5" rx="20" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1.2" />
+    <rect x="0" y="0" width="840" height="402" fill="#F2F2F0" />
+    
+    
+    
+    <line x1="0" y1="401.5" x2="840" y2="401.5" stroke="#DCDCD9" stroke-width="1" />
+    
   
       <g>
         <g clip-path="url(#photos-light-tile-0)">
           
       <g>
-        <defs>
-          <linearGradient id="photos-light-tile-0-sky" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stop-color="#0F172A" />
-            <stop offset="58%" stop-color="#1E293B" />
-            <stop offset="100%" stop-color="#0C1222" />
-          </linearGradient>
-          <linearGradient id="photos-light-tile-0-ribbon1" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-            <stop offset="35%" stop-color="#2DD4BF" stop-opacity="0.62" />
-            <stop offset="68%" stop-color="#818CF8" stop-opacity="0.58" />
-            <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
-          </linearGradient>
-          <radialGradient id="photos-light-tile-0-orb" cx="72%" cy="32%" r="40%">
-            <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.45" />
-            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        <rect x="18" y="18" width="503" height="172" fill="url(#photos-light-tile-0-sky)" />
-        <rect x="18" y="18" width="503" height="172" fill="url(#photos-light-tile-0-orb)" />
-        <g fill="#E2E8F0">
-          <circle cx="88.42" cy="48.959999999999994" r="1.2" opacity="0.7" />
-          <circle cx="158.84" cy="36.92" r="0.9" opacity="0.55" />
-          <circle cx="224.23" cy="59.28" r="1.1" opacity="0.65" />
-          <circle cx="299.68" cy="40.36" r="1.4" opacity="0.8" />
-          <circle cx="360.04" cy="55.84" r="0.8" opacity="0.5" />
-          <circle cx="440.52" cy="43.8" r="1.3" opacity="0.72" />
-          <circle cx="475.73" cy="67.88" r="0.9" opacity="0.45" />
-          <circle cx="123.63" cy="76.48" r="0.8" opacity="0.4" />
-        </g>
-        <path d="M -2 114.32000000000001 C 128.66 38.64, 279.56 131.52, 541 48.959999999999994 L 541 117.75999999999999 C 329.86 164.2, 148.78 86.8, -2 141.83999999999997 Z" fill="url(#photos-light-tile-0-ribbon1)" />
-        <path d="M 18 134.96 L 128.66 110.88000000000001 L 229.26 128.07999999999998 L 360.04 100.56 L 460.64 121.2 L 521 114.32000000000001 L 521 190 L 18 190 Z" fill="#0B1325" opacity="0.88" />
-        <path d="M 18 152.16 L 108.53999999999999 134.96 L 269.5 145.28 L 410.34000000000003 126.36 L 521 141.83999999999997 L 521 190 L 18 190 Z" fill="#050811" />
-        <line x1="18" y1="145.28" x2="521" y2="145.28" stroke="#38BDF8" stroke-opacity="0.24" stroke-width="0.8" />
+        <rect x="16" y="16" width="492" height="148" fill="#E6E6E2" />
+        <polygon points="291.52000000000004,16 508,16 508,146.24 134.07999999999998,164" fill="#C6C6C1" />
+        <polygon points="291.52000000000004,16 370.24,16 222.64,164 134.07999999999998,164" fill="#7A7A76" fill-opacity="0.28" />
+        <rect x="84.88000000000001" y="51.519999999999996" width="108.24" height="112.48" fill="#111111" />
+        <rect x="193.12" y="92.96000000000001" width="78.72" height="71.03999999999999" fill="#7A7A76" />
+        <line x1="16" y1="51.519999999999996" x2="508" y2="51.519999999999996" stroke="#2B2B29" stroke-opacity="0.22" stroke-width="1" />
+        <line x1="291.52000000000004" y1="16" x2="134.07999999999998" y2="164" stroke="#2B2B29" stroke-opacity="0.35" stroke-width="1" />
+        <line x1="370.24" y1="16" x2="370.24" y2="164" stroke="#2B2B29" stroke-opacity="0.16" stroke-width="1" />
+        <g stroke="#2B2B29" stroke-width="1.4" stroke-linecap="square">
+    <line x1="365.74" y1="51.519999999999996" x2="374.74" y2="51.519999999999996" />
+    <line x1="370.24" y1="47.019999999999996" x2="370.24" y2="56.019999999999996" />
+  </g>
       </g>
     
-          <rect x="18" y="18" width="503" height="172" fill="black" fill-opacity="0.06" />
-          <g>
-            <rect x="26" y="26" width="45" height="18" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="48.5" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="0.8" fill="#F8FAFC">NIGHT</text>
-          </g>
-          <g>
-            <rect x="26" y="144" width="124.79999999999997" height="38" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="36" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#F8FAFC">Aurora Horizon</text>
-            <text x="36" y="174" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#E2E8F0">Night Lab · 2026</text>
-          </g>
         </g>
-        <rect x="18" y="18" width="503" height="172" rx="12" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <rect x="16" y="16" width="492" height="148" fill="none" stroke="#DCDCD9" stroke-width="1" />
+        <line x1="16" y1="193.5" x2="508" y2="193.5" stroke="#DCDCD9" stroke-width="1" />
+        <text x="16" y="183" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8A8A88">01</text>
+        <text x="38" y="183" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111111">Aurora Horizon</text>
+        <text x="508" y="183" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8" fill="#8A8A88">NIGHT</text>
       </g>
     
       <g>
         <g clip-path="url(#photos-light-tile-1)">
           
       <g>
-        <defs>
-          <linearGradient id="photos-light-tile-1-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#071923" />
-            <stop offset="100%" stop-color="#0A1224" />
-          </linearGradient>
-          <radialGradient id="photos-light-tile-1-glow" cx="52%" cy="46%" r="55%">
-            <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.28" />
-            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        <rect x="533" y="18" width="289" height="172" fill="url(#photos-light-tile-1-bg)" />
-        <rect x="533" y="18" width="289" height="172" fill="url(#photos-light-tile-1-glow)" />
-        <g stroke="#38BDF8" stroke-opacity="0.34" stroke-width="1.4" fill="none" stroke-linecap="round">
-          <path d="M 533 63.120000000000005 H 635.28 L 651.28 79.12 H 661.28" />
-          <path d="M 533 85.12 H 627.28 L 639.28 97.12 H 661.28" />
-          <path d="M 533 111.12 H 641.28 L 655.28 125.12 H 671.28 V 190" />
-          <path d="M 705.28 81.12 H 731.28 L 749.28 63.120000000000005 H 822" />
-          <path d="M 705.28 97.12 H 741.28 L 759.28 115.12 H 822" />
-          <path d="M 705.28 113.12 H 721.28 L 737.28 129.12 H 822" />
-          <path d="M 673.28 18 V 63.120000000000005 L 683.28 73.12 V 75.12" />
-          <path d="M 693.28 18 V 75.12" />
-          <path d="M 689.28 119.12 V 143.12 L 705.28 159.12 V 190" />
+        <rect x="522" y="16" width="302" height="148" fill="#E6E6E2" />
+        <g stroke="#D1D1CC" stroke-width="1">
+          <line x1="582.4" y1="16" x2="582.4" y2="164" />
+          <line x1="673" y1="16" x2="673" y2="164" />
+          <line x1="763.6" y1="16" x2="763.6" y2="164" />
+          <line x1="522" y1="53" x2="824" y2="53" />
+          <line x1="522" y1="90" x2="824" y2="90" />
+          <line x1="522" y1="127" x2="824" y2="127" />
         </g>
-        <g stroke="#2DD4BF" stroke-opacity="0.72" stroke-width="1.5" fill="none">
-          <path d="M 556.12 55.84 H 645.28 L 661.28 91.12" />
-          <path d="M 705.28 105.12 L 723.28 105.12 L 741.28 87.12 H 798.88" />
-        </g>
-        <rect x="659.28" y="73.12" width="48" height="48" rx="6" fill="#0D1F33" stroke="#5EEAD4" stroke-width="1.5" />
-        <rect x="671.28" y="85.12" width="24" height="24" rx="3" fill="#132D46" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.7" />
-        <circle cx="683.28" cy="97.12" r="3.5" fill="#2DD4BF" />
-        <g fill="#0A1224" stroke="#38BDF8" stroke-width="1.4">
-          <circle cx="556.12" cy="55.84" r="3.5" />
-          <circle cx="798.88" cy="87.12" r="3.5" />
-          <circle cx="635.28" cy="63.120000000000005" r="2.8" />
-          <circle cx="737.28" cy="129.12" r="2.8" />
-          <circle cx="673.28" cy="63.120000000000005" r="2.8" />
-        </g>
+        <rect x="625.344" y="42.344" width="95.312" height="95.312" fill="none" stroke="#2B2B29" stroke-width="1.4" />
+        <rect x="650.208" y="67.208" width="45.58400000000001" height="45.58400000000001" fill="#111111" />
+        <line x1="522" y1="67.208" x2="650.208" y2="67.208" stroke="#2B2B29" stroke-width="1" />
+        <line x1="695.792" y1="112.792" x2="824" y2="112.792" stroke="#2B2B29" stroke-width="1" />
+        <circle cx="720.656" cy="42.344" r="3" fill="#111111" />
+        <circle cx="625.344" cy="137.656" r="3" fill="#E6E6E2" stroke="#111111" stroke-width="1.4" />
       </g>
     
-          <rect x="533" y="18" width="289" height="172" fill="black" fill-opacity="0.06" />
-          <g>
-            <rect x="541" y="26" width="62" height="18" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="572" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="0.8" fill="#F8FAFC">HARDWARE</text>
-          </g>
-          <g>
-            <rect x="541" y="144" width="141.12" height="38" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="551" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#F8FAFC">Precision PCB Trace</text>
-            <text x="551" y="174" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#E2E8F0">Embedded Routing</text>
-          </g>
         </g>
-        <rect x="533" y="18" width="289" height="172" rx="12" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <rect x="522" y="16" width="302" height="148" fill="none" stroke="#DCDCD9" stroke-width="1" />
+        <line x1="522" y1="193.5" x2="824" y2="193.5" stroke="#DCDCD9" stroke-width="1" />
+        <text x="522" y="183" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8A8A88">02</text>
+        <text x="544" y="183" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111111">Precision PCB Trace</text>
+        <text x="824" y="183" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8" fill="#8A8A88">HARDWARE</text>
       </g>
     
       <g>
         <g clip-path="url(#photos-light-tile-2)">
           
       <g>
-        <defs>
-          <linearGradient id="photos-light-tile-2-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#0D1029" />
-            <stop offset="100%" stop-color="#0A1631" />
-          </linearGradient>
-          <radialGradient id="photos-light-tile-2-glow" cx="50%" cy="48%" r="52%">
-            <stop offset="0%" stop-color="#818CF8" stop-opacity="0.34" />
-            <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-          </radialGradient>
-        </defs>
-        <rect x="18" y="202" width="289" height="172" fill="url(#photos-light-tile-2-bg)" />
-        <rect x="18" y="202" width="289" height="172" fill="url(#photos-light-tile-2-glow)" />
-        <g stroke="#818CF8" stroke-opacity="0.14" stroke-width="0.8">
-          <line x1="18" y1="284.56" x2="307" y2="284.56" />
-          <line x1="162.5" y1="202" x2="162.5" y2="374" />
-          <circle cx="162.5" cy="284.56" r="69.83200000000001" fill="none" stroke-dasharray="3 4" />
-          <circle cx="162.5" cy="284.56" r="89.09600000000002" fill="none" stroke-opacity="0.09" />
-        </g>
-        <g fill="none" stroke="#A5B4FC" stroke-width="1.35" stroke-linejoin="round">
-          <polygon points="162.5,233.992 208.252,261.4432 162.5,288.4128 116.74799999999999,261.4432" fill="#818CF8" fill-opacity="0.12" />
-          <polygon points="116.74799999999999,261.4432 162.5,288.4128 162.5,335.128 116.74799999999999,307.6768" fill="#38BDF8" fill-opacity="0.08" />
-          <polygon points="208.252,261.4432 162.5,288.4128 162.5,335.128 208.252,307.6768" fill="#6366F1" fill-opacity="0.18" />
-          <polygon points="162.5,257.5904 185.6168,271.0752 162.5,284.56 139.3832,271.0752" stroke="#38BDF8" stroke-dasharray="3 2" />
-          <line x1="162.5" y1="284.56" x2="162.5" y2="311.5296" stroke="#38BDF8" stroke-dasharray="3 2" />
-        </g>
-        <g fill="#38BDF8">
-          <circle cx="162.5" cy="233.992" r="2.6" />
-          <circle cx="208.252" cy="261.4432" r="2.6" />
-          <circle cx="116.74799999999999" cy="261.4432" r="2.6" />
-          <circle cx="162.5" cy="335.128" r="2.6" />
-          <circle cx="162.5" cy="288.4128" r="3" fill="#C4B5FD" />
-        </g>
+        <rect x="16" y="208" width="302" height="148" fill="#E6E6E2" />
+        <line x1="16" y1="356" x2="318" y2="208" stroke="#D1D1CC" stroke-width="1" />
+        <line x1="167" y1="208" x2="167" y2="356" stroke="#D1D1CC" stroke-width="1" />
+        <polygon points="167,236.78600000000003 211.0448,262.02000000000004 167,287.254 122.95519999999999,262.02000000000004" fill="#F2F2F0" stroke="#2B2B29" stroke-width="1.2" />
+        <polygon points="122.95519999999999,262.02000000000004 167,287.254 167,331.7576 122.95519999999999,306.52360000000004" fill="#C6C6C1" stroke="#2B2B29" stroke-width="1.2" />
+        <polygon points="211.0448,262.02000000000004 167,287.254 167,331.7576 211.0448,306.52360000000004" fill="#111111" stroke="#2B2B29" stroke-width="1.2" />
+        <line x1="167" y1="236.78600000000003" x2="167" y2="271.196" stroke="#2B2B29" stroke-dasharray="2 3" stroke-opacity="0.45" stroke-width="1" />
       </g>
     
-          <rect x="18" y="202" width="289" height="172" fill="black" fill-opacity="0.06" />
-          <g>
-            <rect x="26" y="210" width="68" height="18" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="60" y="222" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="0.8" fill="#F8FAFC">BLUEPRINT</text>
-          </g>
-          <g>
-            <rect x="26" y="328" width="141.59999999999997" height="38" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="36" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#F8FAFC">Parametric Wireframe</text>
-            <text x="36" y="358" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#E2E8F0">3D CAD Study</text>
-          </g>
         </g>
-        <rect x="18" y="202" width="289" height="172" rx="12" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <rect x="16" y="208" width="302" height="148" fill="none" stroke="#DCDCD9" stroke-width="1" />
+        <line x1="16" y1="385.5" x2="318" y2="385.5" stroke="#DCDCD9" stroke-width="1" />
+        <text x="16" y="375" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8A8A88">03</text>
+        <text x="38" y="375" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111111">Parametric Wireframe</text>
+        <text x="318" y="375" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8" fill="#8A8A88">BLUEPRINT</text>
       </g>
     
       <g>
         <g clip-path="url(#photos-light-tile-3)">
           
     <g>
-      <defs>
-        <linearGradient id="photos-light-tile-3-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stop-color="#090D1F" />
-          <stop offset="60%" stop-color="#1A1640" />
-          <stop offset="64%" stop-color="#22305A" />
-          <stop offset="100%" stop-color="#050814" />
-        </linearGradient>
-        <linearGradient id="photos-light-tile-3-beam" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-          <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55" />
-          <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-        </linearGradient>
-      </defs>
-      <rect x="319" y="202" width="503" height="172" fill="url(#photos-light-tile-3-bg)" />
-      <circle cx="711.34" cy="243.28" r="24.080000000000002" fill="#818CF8" fill-opacity="0.22" />
-      <circle cx="711.34" cy="243.28" r="12.9" fill="#E0E7FF" fill-opacity="0.65" />
-      <g fill="#0C1226">
-        <rect x="349.18" y="270.79999999999995" width="35.21" height="41.28" />
-        <rect x="389.42" y="250.16" width="45.269999999999996" height="61.919999999999995" />
-        <rect x="444.75" y="277.68" width="40.24" height="34.4" />
-        <rect x="495.04999999999995" y="236.39999999999998" width="35.21" height="75.68" />
-        <rect x="540.3199999999999" y="258.76" width="55.33" height="53.32" />
-        <rect x="610.74" y="246.71999999999997" width="30.18" height="65.36" />
-        <rect x="656.01" y="269.08" width="50.300000000000004" height="43" />
-        <rect x="721.4000000000001" y="255.32" width="40.24" height="56.760000000000005" />
+      <rect x="332" y="208" width="492" height="148" fill="#E6E6E2" />
+      <rect x="332" y="299.76" width="492" height="56.24000000000001" fill="#C6C6C1" />
+      <line x1="332" y1="299.76" x2="824" y2="299.76" stroke="#111111" stroke-width="1.4" />
+      <g fill="#111111">
+        <rect x="391.04" y="246.48" width="54.12" height="53.28" />
+        <rect x="469.76" y="273.12" width="127.92" height="26.64" />
+        <rect x="646.88" y="234.64" width="88.56" height="65.12" />
       </g>
-      <g fill="#38BDF8" opacity="0.6">
-        <rect x="399.48" y="260.47999999999996" width="4" height="3" />
-        <rect x="414.57" y="270.79999999999995" width="4" height="3" />
-        <rect x="505.11" y="248.44" width="3" height="3" />
-        <rect x="505.11" y="262.2" width="3" height="3" />
-        <rect x="555.41" y="270.79999999999995" width="5" height="3" fill="#C4B5FD" />
-        <rect x="575.53" y="281.12" width="5" height="3" fill="#2DD4BF" />
-        <rect x="731.46" y="267.36" width="4" height="3" fill="#C4B5FD" />
+      <g fill="#7A7A76" fill-opacity="0.4">
+        <rect x="391.04" y="299.76" width="54.12" height="23.68" />
+        <rect x="646.88" y="299.76" width="88.56" height="32.56" />
       </g>
-      <rect x="319" y="312.08" width="503" height="1.5" fill="url(#photos-light-tile-3-beam)" />
-      <g opacity="0.35">
-        <rect x="399.48" y="320.08" width="25.150000000000002" height="2" rx="1" fill="#38BDF8" />
-        <rect x="495.04999999999995" y="326.08" width="40.24" height="2" rx="1" fill="#818CF8" />
-        <rect x="550.38" y="334.08" width="50.300000000000004" height="2" rx="1" fill="#2DD4BF" />
-        <rect x="681.16" y="322.08" width="35.21" height="2" rx="1" fill="#38BDF8" />
-        <rect x="449.78" y="340.08" width="60.36" height="2" rx="1" fill="#818CF8" />
-      </g>
+      <line x1="597.6800000000001" y1="208" x2="597.6800000000001" y2="356" stroke="#2B2B29" stroke-opacity="0.22" stroke-width="1" />
+      <circle cx="597.6800000000001" cy="249.44" r="11.84" fill="none" stroke="#111111" stroke-width="1.2" />
     </g>
   
-          <rect x="319" y="202" width="503" height="172" fill="black" fill-opacity="0.06" />
-          <g>
-            <rect x="327" y="210" width="56" height="18" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="355" y="222" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="0.8" fill="#F8FAFC">GALLERY</text>
-          </g>
-          <g>
-            <rect x="327" y="328" width="119.75999999999999" height="38" rx="9" fill="rgba(15, 23, 42, 0.68)" stroke="rgba(255, 255, 255, 0.20)" stroke-width="0.8" />
-            <text x="337" y="344" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="650" fill="#F8FAFC">Midnight Skyline</text>
-            <text x="337" y="358" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.8" fill="#E2E8F0">City Reflection</text>
-          </g>
         </g>
-        <rect x="319" y="202" width="503" height="172" rx="12" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <rect x="332" y="208" width="492" height="148" fill="none" stroke="#DCDCD9" stroke-width="1" />
+        <line x1="332" y1="385.5" x2="824" y2="385.5" stroke="#DCDCD9" stroke-width="1" />
+        <text x="332" y="375" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#8A8A88">04</text>
+        <text x="354" y="375" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="500" fill="#111111">Midnight Skyline</text>
+        <text x="824" y="375" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8" fill="#8A8A88">GALLERY</text>
       </g>
     
 </svg>

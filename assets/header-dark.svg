@@ -1,64 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="162" viewBox="0 0 840 162" fill="none">
-<defs>
-    <clipPath id="hdr-dark-clip">
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" rx="20" />
-    </clipPath>
-    <linearGradient id="hdr-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1020" />
-      <stop offset="52%" stop-color="#0A0F1D" />
-      <stop offset="100%" stop-color="#070B14" />
-    </linearGradient>
-    <linearGradient id="hdr-dark-rim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="rgba(56, 189, 248, 0.0)" />
-      <stop offset="28%" stop-color="rgba(226, 232, 240, 0.34)" />
-      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="rgba(56, 189, 248, 0.0)" />
-    </linearGradient>
-    <radialGradient id="hdr-dark-glow-a" cx="18%" cy="8%" r="58%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="hdr-dark-glow-b" cx="88%" cy="88%" r="56%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="hdr-dark-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="rgba(148, 163, 184, 0.13)" />
-    </pattern>
-  
-    <linearGradient id="hdr-dark-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F1F5F9" />
-      <stop offset="62%" stop-color="#38BDF8" />
-      <stop offset="100%" stop-color="#818CF8" />
-    </linearGradient>
-    <filter id="hdr-dark-dot-glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="2.5" result="b" />
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="332" viewBox="0 0 840 332" fill="none">
 
       
-    <g clip-path="url(#hdr-dark-clip)">
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-dark-bg)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-dark-glow-a)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-dark-glow-b)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-dark-grid)" opacity="0.65" />
-      <line x1="20" y1="1.25" x2="820" y2="1.25" stroke="url(#hdr-dark-rim)" stroke-width="1.2" />
-    </g>
-    <rect x="0.75" y="0.75" width="838.5" height="160.5" rx="20" fill="none" stroke="rgba(148, 163, 184, 0.18)" stroke-width="1.2" />
+    <rect x="0" y="0" width="840" height="332" fill="#111111" />
+    <line x1="0" y1="0" x2="840" y2="332" stroke="#1D1D1B" stroke-width="1" />
+    <line x1="120" y1="0" x2="120" y2="332" stroke="#262624" stroke-width="1" />
+<line x1="470" y1="0" x2="470" y2="332" stroke="#262624" stroke-width="1" />
+    
+    <line x1="0" y1="331.5" x2="840" y2="331.5" stroke="#262624" stroke-width="1" />
+    
   
-      <g>
-        <text x="32" y="38" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#38BDF8">@wumanheyidao  ·  DIGITAL WORKBENCH</text>
-        <text x="32" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="url(#hdr-dark-name-grad)">wumanheyidao</text>
-        <text x="32" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#F1F5F9">折腾硬件、代码与 AI 的数字工作台</text>
-        <text x="32" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#94A3B8">Building hardware, software &amp; AI experiments.</text>
+      <text x="14" y="92" textLength="812" lengthAdjust="spacingAndGlyphs" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3" fill="#F2F2F0">WUMANHEYIDAO</text>
 
+      <line x1="0" y1="136" x2="840" y2="136" stroke="#262624" stroke-width="1" />
+      <g stroke="#F2F2F0" stroke-width="2.8" stroke-linecap="square">
+    <line x1="16.5" y1="120" x2="27.5" y2="120" />
+    <line x1="22" y1="114.5" x2="22" y2="125.5" />
+  </g>
+      
         <g>
           <rect x="610" y="26" width="198" height="28" rx="14" fill="rgba(15, 23, 42, 0.72)" stroke="rgba(148, 163, 184, 0.18)" stroke-width="1" />
           <circle cx="624" cy="40" r="3.6" fill="#34D399" filter="url(#hdr-dark-dot-glow)" />
           <text x="635" y="44" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#F1F5F9">Working on wumanheyidao</text>
         </g>
 
+      <g font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="500" fill="#F2F2F0">
+        <text x="120" y="206">Hardware &amp; Code.</text>
+        <text x="120" y="222" fill="#A3A3A0">Quiet execution.</text>
+      </g>
+
+      <g font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" fill="#F2F2F0">
+        <text x="470" y="204" font-size="21" font-weight="500" letter-spacing="-0.4">折腾硬件、代码与 AI 的数字工作台</text>
         
           <g>
             <rect x="530" y="82" width="86" height="54" rx="12" fill="rgba(15, 23, 42, 0.52)" stroke="rgba(148, 163, 184, 0.14)" stroke-width="1" />

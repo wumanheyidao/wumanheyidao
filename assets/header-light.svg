@@ -1,64 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="162" viewBox="0 0 840 162" fill="none">
-<defs>
-    <clipPath id="hdr-light-clip">
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" rx="20" />
-    </clipPath>
-    <linearGradient id="hdr-light-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="52%" stop-color="#F8FAFC" />
-      <stop offset="100%" stop-color="#F1F5F9" />
-    </linearGradient>
-    <linearGradient id="hdr-light-rim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="rgba(14, 165, 233, 0.0)" />
-      <stop offset="28%" stop-color="rgba(255, 255, 255, 0.95)" />
-      <stop offset="68%" stop-color="#0284C7" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="rgba(14, 165, 233, 0.0)" />
-    </linearGradient>
-    <radialGradient id="hdr-light-glow-a" cx="18%" cy="8%" r="58%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="hdr-light-glow-b" cx="88%" cy="88%" r="56%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="hdr-light-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="rgba(15, 23, 42, 0.08)" />
-    </pattern>
-  
-    <linearGradient id="hdr-light-name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A" />
-      <stop offset="62%" stop-color="#0284C7" />
-      <stop offset="100%" stop-color="#6366F1" />
-    </linearGradient>
-    <filter id="hdr-light-dot-glow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="2.5" result="b" />
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="332" viewBox="0 0 840 332" fill="none">
 
       
-    <g clip-path="url(#hdr-light-clip)">
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-light-bg)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-light-glow-a)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-light-glow-b)" />
-      <rect x="0.75" y="0.75" width="838.5" height="160.5" fill="url(#hdr-light-grid)" opacity="0.65" />
-      <line x1="20" y1="1.25" x2="820" y2="1.25" stroke="url(#hdr-light-rim)" stroke-width="1.2" />
-    </g>
-    <rect x="0.75" y="0.75" width="838.5" height="160.5" rx="20" fill="none" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1.2" />
+    <rect x="0" y="0" width="840" height="332" fill="#F2F2F0" />
+    <line x1="0" y1="0" x2="840" y2="332" stroke="#E4E4E0" stroke-width="1" />
+    <line x1="120" y1="0" x2="120" y2="332" stroke="#DCDCD9" stroke-width="1" />
+<line x1="470" y1="0" x2="470" y2="332" stroke="#DCDCD9" stroke-width="1" />
+    
+    <line x1="0" y1="331.5" x2="840" y2="331.5" stroke="#DCDCD9" stroke-width="1" />
+    
   
-      <g>
-        <text x="32" y="38" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.5" fill="#0284C7">@wumanheyidao  ·  DIGITAL WORKBENCH</text>
-        <text x="32" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.6" fill="url(#hdr-light-name-grad)">wumanheyidao</text>
-        <text x="32" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#0F172A">折腾硬件、代码与 AI 的数字工作台</text>
-        <text x="32" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#475569">Building hardware, software &amp; AI experiments.</text>
+      <text x="14" y="92" textLength="812" lengthAdjust="spacingAndGlyphs" font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3" fill="#111111">WUMANHEYIDAO</text>
 
+      <line x1="0" y1="136" x2="840" y2="136" stroke="#DCDCD9" stroke-width="1" />
+      <g stroke="#111111" stroke-width="2.8" stroke-linecap="square">
+    <line x1="16.5" y1="120" x2="27.5" y2="120" />
+    <line x1="22" y1="114.5" x2="22" y2="125.5" />
+  </g>
+      
         <g>
           <rect x="610" y="26" width="198" height="28" rx="14" fill="rgba(255, 255, 255, 0.85)" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
           <circle cx="624" cy="40" r="3.6" fill="#10B981" filter="url(#hdr-light-dot-glow)" />
           <text x="635" y="44" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#0F172A">Working on wumanheyidao</text>
         </g>
 
+      <g font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="500" fill="#111111">
+        <text x="120" y="206">Hardware &amp; Code.</text>
+        <text x="120" y="222" fill="#555555">Quiet execution.</text>
+      </g>
+
+      <g font-family="'Helvetica Neue', Helvetica, 'Inter', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" fill="#111111">
+        <text x="470" y="204" font-size="21" font-weight="500" letter-spacing="-0.4">折腾硬件、代码与 AI 的数字工作台</text>
         
           <g>
             <rect x="530" y="82" width="86" height="54" rx="12" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
