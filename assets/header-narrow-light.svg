@@ -53,15 +53,15 @@
       <text x="20" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#0F172A">折腾硬件、代码与 AI 的数字工作台</text>
 
       <g>
-        <rect x="20" y="99" width="175" height="24" rx="12" fill="rgba(255, 255, 255, 0.85)" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
+        <rect x="20" y="99" width="189" height="24" rx="12" fill="rgba(255, 255, 255, 0.85)" stroke="rgba(15, 23, 42, 0.10)" stroke-width="1" />
         <circle cx="32" cy="111" r="3.2" fill="#10B981" filter="url(#hdr-narrow-light-dot-glow)" />
-        <text x="42" y="115" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#0F172A">Working on Smart-Farm</text>
+        <text x="42" y="115" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#0F172A">Working on wumanheyidao</text>
       </g>
 
       
         <g>
           <rect x="20" y="136" width="114.66666666666667" height="48" rx="10" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
-          <text x="77.33333333333334" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0F172A">2</text>
+          <text x="77.33333333333334" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0F172A">3</text>
           <text x="77.33333333333334" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#64748B">REPOS</text>
         </g>
       
@@ -73,7 +73,7 @@
       
         <g>
           <rect x="265.33333333333337" y="136" width="114.66666666666667" height="48" rx="10" fill="rgba(255, 255, 255, 0.72)" stroke="rgba(15, 23, 42, 0.08)" stroke-width="1" />
-          <text x="322.6666666666667" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0284C7">13</text>
+          <text x="322.6666666666667" y="159" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0284C7">15</text>
           <text x="322.6666666666667" y="174" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Cascadia Code', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" letter-spacing="1" fill="#64748B">CONTRIB</text>
         </g>
       

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25 21:04",
-  "updatedAtIso": "2026-12-25T13:04:36.538Z",
+  "updatedAt": "2026-12-25 21:27",
+  "updatedAtIso": "2026-12-25T13:27:00.923Z",
   "timezone": "Asia/Shanghai",
-  "source": "public",
+  "source": "graphql",
   "user": "wumanheyidao",
   "name": "wumanheyidao",
   "bio": "",
   "followers": 0,
-  "publicRepos": 2,
+  "publicRepos": 3,
   "totalStars": 0,
   "latestPushedRepo": {
-    "fullName": "wumanheyidao/Smart-Farm",
-    "name": "Smart-Farm",
-    "pushedAt": "2026-05-22T09:56:22Z"
+    "fullName": "wumanheyidao/wumanheyidao",
+    "name": "wumanheyidao",
+    "pushedAt": "2026-12-25T13:26:43Z"
   },
   "repos": {
     "wumanheyidao/Smart-Farm": {
@@ -23,7 +23,7 @@
       "stars": 0,
       "forks": 0,
       "language": "C++",
-      "languageColor": "",
+      "languageColor": "#f34b7d",
       "pushedAt": "2026-05-22T09:56:22Z",
       "url": "https://github.com/wumanheyidao/Smart-Farm"
     },
@@ -34,16 +34,16 @@
       "stars": 0,
       "forks": 0,
       "language": "HTML",
-      "languageColor": "",
+      "languageColor": "#e34c26",
       "pushedAt": "2026-02-26T14:56:54Z",
       "url": "https://github.com/wumanheyidao/poker-game"
     }
   },
   "contributions": {
-    "total": 13,
-    "activeDays": 3,
+    "total": 15,
+    "activeDays": 4,
     "bestStreak": 2,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "days": [
       {
         "date": "2025-12-21",
@@ -1892,8 +1892,8 @@
       },
       {
         "date": "2026-12-25",
-        "count": 0,
-        "level": 0
+        "count": 2,
+        "level": 1
       }
     ]
   }
