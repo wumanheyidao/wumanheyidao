@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26 07:01",
-  "updatedAtIso": "2026-12-25T23:01:55.087Z",
+  "updatedAt": "2026-12-26 14:05",
+  "updatedAtIso": "2026-12-26T06:05:40.402Z",
   "timezone": "Asia/Shanghai",
   "source": "graphql",
   "user": "wumanheyidao",
@@ -11,9 +11,9 @@
   "publicRepos": 3,
   "totalStars": 0,
   "latestPushedRepo": {
-    "fullName": "wumanheyidao/poker-game",
-    "name": "poker-game",
-    "pushedAt": "2026-12-25T14:24:49Z"
+    "fullName": "wumanheyidao/wumanheyidao",
+    "name": "wumanheyidao",
+    "pushedAt": "2026-12-25T23:01:55Z"
   },
   "repos": {
     "wumanheyidao/Smart-Farm": {
@@ -1894,6 +1894,11 @@
         "date": "2026-12-25",
         "count": 5,
         "level": 3
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "level": 0
       }
     ]
   }
